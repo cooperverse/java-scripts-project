@@ -1,0 +1,15 @@
+.social_img{
+    width: 40px;
+    height: 40px;
+    padding:5px;
+}
+.link{
+    display:flex;
+}
+.member{
+    padding: 10px;
+    margin: 15px;
+    &img{
+        align-self: center;
+    }
+}
